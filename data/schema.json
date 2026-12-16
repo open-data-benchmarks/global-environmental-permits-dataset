@@ -1,0 +1,90 @@
+{
+  "repo": "global-environmental-permits-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "global_environmental_permits_dataset.parquet",
+      "rows": 222566,
+      "bytes": 11284644,
+      "columns": [
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "project_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "proponent",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sector",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "submitted_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "decided_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "expires_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "admin_area",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "latitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "investment_million_usd",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "note",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
